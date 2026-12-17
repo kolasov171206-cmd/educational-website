@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Форма обратной связи и ответы на вопросы об образовательном видеоконтенте.">
+<meta name="keywords" content="учебный видеоконтент, обучение, видеоуроки, скринкасты, образование">
+<meta name="author" content="Учебный видеоконтент">
+<link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+<link rel="stylesheet" href="style.css">
+<title>Контакты и вопросы — Учебный видеоконтент</title>
+</head>
+<body>
+<div id="content">
+<header class="site-header">
+<img src="Images/logo.svg" alt="Логотип Учебный видеоконтент" width="110" height="68">
+<h1>Учебный видеоконтент</h1>
+</header>
+<nav aria-label="Основная навигация">
+<a href="index.html">Главная</a><a href="video.html">Живое видео</a>
+<a href="skrincast.html">Скринкасты</a><a aria-current="page" href="questions.html">Контакты и вопросы</a>
+</nav>
+
+<main><section class="hero"><div><p class="small">ОБРАТНАЯ СВЯЗЬ</p><h2>Контакты и вопросы</h2>
+<p class="lead">Отправьте вопрос по материалам ресурса или предложите тему для нового учебного раздела.</p>
+<p>Заполните форму. В учебном макете отправка демонстрируется на стороне браузера: данные не передаются на сервер.</p></div>
+<figure><img src="Images/contact.svg" alt="Иллюстрация сообщения"><figcaption>Общение с автором ресурса</figcaption></figure></section>
+<section><h2>Форма обратной связи</h2><form action="#" method="get">
+<div><label for="name">Ваше имя</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+<div><label for="email">Электронная почта</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+<div><label for="topic">Тема обращения</label><select id="topic" name="topic"><option value="question">Вопрос по материалу</option><option value="suggestion">Предложение</option><option value="error">Сообщить об ошибке</option></select></div>
+<div><label for="message">Сообщение</label><textarea id="message" name="message" required></textarea></div>
+<fieldset><legend>Какой раздел вас интересует?</legend><label><input type="radio" name="section" value="video"> Живое видео</label><br><label><input type="radio" name="section" value="screencast"> Скринкасты</label><br><label><input type="radio" name="section" value="general" checked> Общий вопрос</label></fieldset>
+<label><input type="checkbox" name="consent" required> Я согласен(на) на обработку данных для ответа на обращение.</label>
+<button type="submit">Подготовить обращение</button></form>
+<p class="small">Для реального сбора сообщений потребуется серверная обработка формы и политика конфиденциальности.</p></section>
+<section><h2>Часто задаваемые вопросы</h2>
+<details><summary>Чем скринкаст отличается от живого видео?</summary><p>В скринкасте основное содержание — запись экрана и действия в цифровой среде. В живом видео обычно присутствует человек или демонстрируемый объект.</p></details>
+<details><summary>Можно ли использовать видео для самостоятельного обучения?</summary><p>Да. Короткие ролики, конспекты и вопросы для самопроверки помогают изучать тему в удобном темпе.</p></details>
+</section></main>
+<footer><p>Образовательный ресурс «Учебный видеоконтент»</p><p class="small">Материалы сайта предназначены для знакомства с форматами учебного видео.</p></footer>
+</div>
+</body>
+</html>
